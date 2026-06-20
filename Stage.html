@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stage | Nathan Simon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="stage-page">
+    <nav>
+        <div class="logo">
+            <img src="MG_bleu.png" alt="MG NS" class="nav-monogram">
+            NATHAN <strong>SIMON</strong>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <div class="dropdown">
+                <a href="portfolio.html" class="active dropbtn">Compétences &amp; Projets</a>
+                <div class="dropdown-content">
+                    <a href="Traiter.html">Traiter des données</a>
+                    <a href="Analyser.html">Analyser des données</a>
+                    <a href="Valoriser.html">Valoriser les résultats</a>
+                    <a href="Modeliser.html">Modéliser les données</a>
+                    <a href="Stage.html">Stage</a>
+                </div>
+            </div>
+			<a href="Perspectives.html">Perspectives</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="stage-hero">
+        <div class="container">
+            <span class="stage-badge">Stage · 12 semaines</span>
+            <h1>Stage chez Eureden</h1>
+            <p>Modernisation et automatisation des flux de données au sein du pôle Business Intelligence d'un groupe coopératif agroalimentaire breton.</p>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="info-grid">
+            <div class="info-card">
+                <span class="icon">🏢</span>
+                <strong>Eureden</strong>
+                <span>Coopérative agroalimentaire</span>
+            </div>
+            <div class="info-card">
+                <span class="icon">📅</span>
+                <strong>12 semaines</strong>
+                <span>Pôle Business Intelligence</span>
+            </div>
+            <div class="info-card">
+                <span class="icon">📍</span>
+                <strong>Bretagne</strong>
+                <span>Landerneau &amp; Theix</span>
+            </div>
+        </div>
+
+        <section class="project-card" style="margin-top: 10px;">
+            <div class="icon-title-flex">
+                <span class="card-icon">🌾</span>
+                <h2>Présentation d'Eureden</h2>
+            </div>
+            <p class="text-presentation" style="text-align:left; margin-top: 12px;">
+                <strong>Eureden</strong> est une coopérative agroalimentaire française dont le siège est situé à Landerneau,
+                dans le Finistère. Le groupe rassemble plusieurs marques connues du grand public comme Paysan Breton,
+                d'Aucy ou Jean Nicolas, et se classe au troisième rang des coopératives polyvalentes françaises avec
+                un chiffre d'affaires de 3,7 milliards d'euros en 2024.
+            </p>
+            <p class="text-presentation" style="text-align:left; margin-top: 12px;">
+                Le stage s'est déroulé au sein du pôle <strong>Business Intelligence</strong>, rattaché à la Direction
+                des Services Informatiques (DSI) et réparti entre les sites de Landerneau et de Theix. Cette équipe assure
+                la collecte, l'intégration et la mise à disposition des données qui alimentent les outils décisionnels
+                du groupe : tableaux de bord, reporting et indicateurs de performance.
+            </p>
+        </section>
+
+        <section class="project-card" style="margin-top: 24px;">
+            <h2 style="margin-bottom: 18px;">Contexte et problématique</h2>
+            <p class="text-presentation" style="text-align:left;">
+                Le pôle BI s'appuyait jusqu'à présent sur <strong>Talend</strong> comme principal outil ETL pour orchestrer
+                les flux de données du groupe. Face à la complexité croissante de maintenance de cet outil, Eureden a
+                engagé un projet de migration vers <strong>IDMC</strong>, plateforme Cloud éditée par Informatica,
+                pour centraliser l'ensemble du traitement des données dans un environnement unique et accessible.
+            </p>
+            <p class="text-presentation" style="text-align:left; margin-top: 12px;">
+                Le fil directeur du stage s'est résumé à une question centrale : comment concevoir et développer,
+                de bout en bout sur IDMC, un processus d'ingestion automatisé, générique et entièrement paramétrable,
+                capable d'extraire des données de sources relationnelles variées, d'en contrôler la cohérence avant
+                et après chargement, et de les déposer dans le data lake Athéna du groupe hébergé sur AWS.
+            </p>
+            <div class="tech-tags">
+                <span class="tech-tag">IDMC</span>
+                <span class="tech-tag">Talend</span>
+                <span class="tech-tag">AWS Athéna / S3</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Oracle</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">VTOM</span>
+                <span class="tech-tag">DBeaver</span>
+                <span class="tech-tag">DrawDB</span>
+            </div>
+        </section>
+
+        <section class="project-card" style="margin-top: 24px; border-left: 5px solid var(--eureden-lime);">
+            <h2 style="margin-bottom: 8px;">Missions réalisées</h2>
+
+            <div class="mission-block">
+                <span class="stage-subtitle">Mission préliminaire</span>
+                <h4>Automatisation de la purge des tables de logs et de stats Talend</h4>
+                <p>
+                    Première prise en main concrète d'IDMC : conception d'un traitement automatisé pour ne conserver
+                    que les six derniers mois de données dans les tables d'historique d'exécution de Talend.
+                    L'absence de clé primaire sur ces tables a nécessité l'utilisation de la colonne de date comme
+                    référence de suppression, et l'ajout d'un compteur via un script Java pour suivre le nombre de
+                    lignes supprimées à chaque exécution. Le traitement a ensuite été déployé en production avec un
+                    ordonnancement automatique via VTOM.
+                </p>
+            </div>
+
+            <div class="mission-block">
+                <span class="stage-subtitle">Mission principale</span>
+                <h4>Migration du processus d'ingestion de Talend vers IDMC</h4>
+                <p>
+                    Conception complète d'un processus d'ingestion générique permettant de copier des tables depuis
+                    des sources Oracle, PostgreSQL et SQL Server vers le data lake Athéna, sans développement
+                    spécifique pour chaque nouvelle table à ajouter. Le travail s'est organisé autour de quatre
+                    grands axes : un système de paramétrage reposant sur deux tables PostgreSQL (paramétrage et
+                    suivi), un pré-contrôle vérifiant la cohérence structurelle des champs entre source et cible,
+                    un mapping d'ingestion entièrement paramétré dynamiquement, et un post-contrôle validant le
+                    nombre de lignes copiées. L'ensemble est orchestré par un Taskflow fonctionnant en boucle
+                    itérative, avec une gestion des erreurs à chaque étape clé et un mécanisme de reprise ciblé
+                    sur les seules tables en échec.
+                </p>
+            </div>
+        </section>
+
+        <section style="margin-top: 30px;">
+            <h2 style="margin-bottom: 24px; color: var(--text-dark);">Compétences mobilisées</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>IDMC &amp; ETL</h3>
+                    <p class="text-presentation">Conception de mappings et orchestration de Taskflows sur la plateforme Cloud d'Informatica.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>SQL &amp; Modélisation</h3>
+                    <p class="text-presentation">Requêtage multi-SGBD et modélisation du système de paramétrage sous DrawDB et DBeaver.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Java</h3>
+                    <p class="text-presentation">Scripts de normalisation des types de données entre SGBD hétérogènes et Athéna.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="thin-separator">
+
+        <section class="project-card" style="margin-top: 10px;">
+            <h2 style="margin-bottom: 10px;">Talend vs IDMC : ce que le nouveau processus apporte</h2>
+            <p class="text-presentation" style="text-align:left; margin-bottom: 6px;">
+                Au-delà de la simple migration, l'objectif était de moderniser le traitement existant en renforçant
+                le contrôle des données et le suivi des exécutions.
+            </p>
+            <table class="compare-table">
+                <tr>
+                    <th>Fonctionnalité</th>
+                    <th>Traitement Talend</th>
+                    <th>Traitement IDMC</th>
+                </tr>
+                <tr>
+                    <td>Table de suivi détaillée des ingestions</td>
+                    <td><span class="check-no">Fichier de logs</span></td>
+                    <td><span class="check-yes">✓ Table de suivi</span></td>
+                </tr>
+                <tr>
+                    <td>Pré-contrôle de cohérence des champs</td>
+                    <td><span class="check-no">✗</span></td>
+                    <td><span class="check-yes">✓</span></td>
+                </tr>
+                <tr>
+                    <td>Création automatique table / schéma cible</td>
+                    <td><span class="check-no">Autre traitement</span></td>
+                    <td><span class="check-yes">✓</span></td>
+                </tr>
+                <tr>
+                    <td>Reprise automatique sur les tables en erreur</td>
+                    <td><span class="check-no">Fichier dédié</span></td>
+                    <td><span class="check-yes">✓ Automatique</span></td>
+                </tr>
+                <tr>
+                    <td>Ingestion de plusieurs tables en parallèle</td>
+                    <td><span class="check-yes">✓</span></td>
+                    <td><span class="check-no">✗ (limite actuelle)</span></td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="project-card" style="margin-top: 24px;">
+            <h2 style="margin-bottom: 12px;">Difficultés techniques rencontrées</h2>
+            <p class="text-presentation" style="text-align:left;">
+                Le développement s'est heurté à plusieurs obstacles caractéristiques d'un environnement encore peu
+                maîtrisé en début de stage. La diversité des types de données selon les SGBD source a nécessité
+                la construction d'une table de correspondance complète vers les types Athéna. La gestion des
+                paramètres entre mappings au sein du Taskflow a posé des problèmes de rétention de valeurs entre
+                deux itérations, résolus après plusieurs itérations et un échange avec le support technique d'IDMC.
+                Enfin, l'absence de journaux d'erreurs détaillés sur la plateforme a parfois considérablement
+                allongé les phases de diagnostic.
+            </p>
+            <p class="text-presentation" style="text-align:left; margin-top: 12px;">
+                Le mode <strong>DELTA</strong>, qui devait permettre de ne récupérer que les lignes nouvelles ou
+                modifiées depuis la dernière exécution, n'a pas pu être développé dans le temps imparti. Les bases
+                nécessaires à sa mise en œuvre future ont toutefois été posées dans les tables de paramétrage et
+                de suivi.
+            </p>
+        </section>
+
+        <div class="quote-block">
+            Ce stage m'a permis de mieux cerner mes préférences professionnelles. Si l'expérience a été formatrice
+            sur le plan technique comme relationnel, le domaine de la préparation et de l'intégration des données
+            correspond finalement moins à mes affinités que celui de l'analyse statistique, vers lequel je souhaite
+            désormais orienter mon alternance de troisième année.
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; margin-bottom: 20px;">
+            <a href="portfolio.html" class="btn btn-outline">← Retour aux compétences</a>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <p>Nathan Simon - BUT 2 Science des Données</p>
+        <div class="links">
+            <a href="mailto:nath.nomis@gmail.com">Email</a> •
+            <a href="https://www.linkedin.com/in/nathan-simon-587635330/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script>
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0, rootMargin: '0px 0px -20px 0px' });
+
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>

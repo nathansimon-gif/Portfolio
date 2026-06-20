@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modéliser les données | Nathan Simon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="MG_bleu.png" alt="MG NS" class="nav-monogram">
+            NATHAN <strong>SIMON</strong>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <div class="dropdown">
+                <a href="portfolio.html" class="active dropbtn">Compétences &amp; Projets</a>
+                <div class="dropdown-content">
+                    <a href="Traiter.html">Traiter des données</a>
+                    <a href="Analyser.html">Analyser des données</a>
+                    <a href="Valoriser.html">Valoriser les résultats</a>
+                    <a href="Modeliser.html">Modéliser les données</a>
+                    <a href="Stage.html">Stage</a>
+                </div>
+            </div>
+			<a href="Perspectives.html">Perspectives</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="section-header" style="text-align: center; margin-bottom: 60px;">
+            <span class="badge3">Compétence 4</span>
+            <h1 style="font-size: 4rem;">MODÉLISER</h1>
+        </header>
+
+        <section class="project-card text-center">
+            <h3>Présentation de la compétence</h3>
+            <p class="text-presentation">
+                La compétence <strong>Modéliser des données</strong> consiste à représenter des phénomènes réels à l'aide d'outils mathématiques pour anticiper des comportements futurs. 
+            </p>
+            <p class="text-presentation">
+                Cette compétence, spécifique au parcours <strong>EMS</strong>, montre comment construire des modèles prédictifs (régressions, modèles de séries temporelles) et valider leur robustesse statistique. C'est l'étape clé pour transformer une analyse passée en une vision prévisionnelle.
+            </p>
+        </section>
+
+        <section style="margin-top: 50px;">
+            <h3 style="text-align: center;">Outils & Environnements techniques</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>RStudio</h3>
+                    <p class="text-presentation">Ajustement de modèles linéaires et validation des hypothèses (normalité, résidus).</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p class="text-presentation">Introduction aux algorithmes de prédiction et de classification.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Modélisation linéaire</h3>
+                    <p class="text-presentation">Expertise en tests d'hypothèses et intervalles de confiance pour l'aide à la décision.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="thin-separator">
+        <h2 style="color: var(--text-dark);">PROJETS - 2ème Année</h2>
+		<a href="SAE_301.html" style="text-decoration: none; color: inherit; display: block;">
+			<div class="sae-block">
+				<div class="sae-image"><img src="SAE_301.png" alt="SAE 3.01"></div>
+				<div class="sae-content">
+					<span class="tag">SAE 3.EMS.01</span>
+					<h3>Recueil et analyse de données par échantillonnage ou plan d'expérience</h3>
+					<p class="text-presentation-list">Développement des compétences en méthodologie d'enquête, de la <strong>conception du plan de sondage</strong> à la <strong>restitution des résultats</strong>. Travail sur le choix judicieux de l'échantillon et l'estimation d'indicateurs statistiques précis. L'enjeu majeur a été de garantir la <strong>fiabilité des données</strong> en évaluant la <strong>représentativité de l'échantillon</strong> et en analysant la précision des résultats obtenus.</p>
+				</div>
+			</div>
+		</a>
+		<a href="SAE_401.html" style="text-decoration: none; color: inherit; display: block;">
+			<div class="sae-block">
+				<div class="sae-image"><img src="SAE_401.png" alt="SAE 4.01"></div>
+				<div class="sae-content">
+					<span class="tag">SAE 4.EMS.01</span>
+					<h3>Expliquer ou prédire une variable quantitative à partir de plusieurs facteurs</h3>
+					<p class="text-presentation-list">Mise en œuvre d'une <strong>modélisation linéaire multivariée</strong> 
+    complète : choix du modèle adapté aux types de variables (régression linéaire, ANOVA, analyse de covariance), 
+    ajustement, interprétation des estimateurs, tests de significativité des paramètres, détection des points aberrants, 
+    <strong>validation par l'étude des résidus</strong> et sélection des variables explicatives via le critère AIC. 
+    Des prévisions ont été effectuées à partir du modèle retenu.</p>
+				</div>
+			</div>
+		</a>
+    </div>
+
+    <footer id="contact">
+        <p>Intéressé par mon profil ? Contactez-moi pour mon stage de 12 semaines débutant le <strong>30 mars 2026</strong>.</p>
+        <div class="links">
+            <a href="mailto:nath.nomis@gmail.com">Email</a> • 
+            <a href="https://www.linkedin.com/in/nathan-simon-587635330/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+    <script>
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0, rootMargin: '0px 0px -20px 0px' });
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
